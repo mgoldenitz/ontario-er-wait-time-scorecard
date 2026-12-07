@@ -2,7 +2,7 @@
 
 This is a five-page Power BI scorecard. It compares emergency department (ED) wait times at Trillium Health Partners' three Mississauga-area sites with the Ontario average, the provincial targets and neighbouring hospitals. The data is 13 months of public Ontario Health reporting (July 2025 to July 2026) and a July 2026 provincial ranking of 150+ EDs.
 
-![Scorecard page](images/scorecard.png)
+![Scorecard page](docs/images/scorecard.png)
 
 ## Key findings
 
@@ -23,11 +23,11 @@ With 13 months per site, the volume and wait-time correlations as well as the re
 - Volume & patient mix: share of visits by patient type, monthly visits, and a scatter plot of monthly volume against wait time.
 - Methods & caveats: data source, definitions, build steps and limitations.
 
-![Trends page](images/trends.png)
-![Province ranking page](images/province-ranking.png)
-![Volume and patient mix page](images/volume-patient-mix.png)
+![Trends page](docs/images/trends.png)
+![Province ranking page](docs/images/province-ranking.png)
+![Volume and patient mix page](docs/images/volume-patient-mix.png)
 
-![Regression: Credit Valley's gap before and after adjustment](images/regression-gap.png)
+![Regression: Credit Valley's gap before and after adjustment](docs/images/regression-gap.png)
 
 *Credit Valley's gap compared with Mississauga, with 95% confidence intervals (OLS, 26 site-months). The gap does not shrink after adjusting for monthly volume and patient mix, so Credit Valley being busier or seeing more serious and life-threatening conditions does not explain it. Created with `er_analysis.py`.*
 
@@ -43,17 +43,17 @@ With 13 months per site, the volume and wait-time correlations as well as the re
 
 ## Diagrams
 
-![Data flow](images/diagram-dataflow.svg)
+![Data flow](docs/images/diagram-dataflow.svg)
 
 Ontario Health exports to the Power BI scorecard, checked by er_analysis.py.
 
 ## Repository contents
 
-- `ER_Wait_Time_Scorecard.pdf`: a static PDF of all five pages
-- `ER_Wait_Time_Scorecard.pbix`: a Power BI file for exploration of the data
+- `dashboard/ER_Wait_Time_Scorecard.pdf`: a static PDF of all five pages
+- `dashboard/ER_Wait_Time_Scorecard.pbix`: a Power BI file for exploration of the data
 - `er_analysis.py`: Python validation, statistics and regression
 - `data/README.md`: how to download the 30 monthly CSV exports and the July 2026 hospital comparison table, which are not stored here (see Data)
-- `images/`: page screenshots and the regression chart
+- `docs/images/`: page screenshots and the regression chart
 
 ## How to run
 

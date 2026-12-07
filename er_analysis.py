@@ -153,7 +153,7 @@ full = smf.ols("LOSadmitted_avg ~ site + visits_k + pct_admitted + pct_high", da
 print("\nAdjusted model for admitted patients (coefficients in hours):")
 print(full.summary().tables[1])
 
-# Figure: the gap before and after adjustment (saved to images/regression-gap.png)
+# Figure: the gap before and after adjustment (saved to docs/images/regression-gap.png)
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
@@ -177,5 +177,5 @@ for ax, outcome in zip(axes, res["Outcome"].unique()):
 fig.suptitle("Credit Valley's longer waits remain after adjusting for volume and patient mix "
              "(26 site-months, Jul 2025 to Jul 2026)", fontsize=11.5, x=0.01, ha="left")
 fig.tight_layout(rect=(0, 0, 1, 0.93), w_pad=3)
-fig.savefig(Path(__file__).parent / "images" / "regression-gap.png", dpi=200, bbox_inches="tight")
-print("\nSaved images/regression-gap.png")
+fig.savefig(Path(__file__).parent / "docs" / "images" / "regression-gap.png", dpi=200, bbox_inches="tight")
+print("\nSaved docs/images/regression-gap.png")
