@@ -67,6 +67,8 @@ Ontario Health, [Time Spent in Emergency Departments](https://ontariohealth.ca/s
 
 Definitions: low urgency is CTAS 4 to 5 (target 4 h); high urgency is CTAS 1 to 3, not admitted (target 8 h); admitted patients have an 8 h target. The provincial goal is 90% of patients within target. Queensway Health Centre is an urgent care centre with no admissions, so it is not directly comparable to a full ED.
 
+The code is licensed under the MIT License (see LICENSE). Each data source keeps its own licence and terms (see Data).
+
 ## Author
 
 Michael Goldenitz, Applied Data Analytics and Visualization, Sheridan College. HBSc Psychology and Philosophy, University of Toronto Mississauga.
