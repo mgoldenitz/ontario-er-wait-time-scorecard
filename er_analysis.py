@@ -9,6 +9,7 @@ Needs: pandas, numpy, openpyxl, statsmodels, matplotlib
        (pip install pandas numpy openpyxl statsmodels matplotlib)
 """
 from pathlib import Path
+
 import numpy as np
 import pandas as pd
 import statsmodels.formula.api as smf
@@ -121,6 +122,7 @@ print(full.summary().tables[1])
 
 # Figure: the gap before and after adjustment (saved to docs/images/regression-gap.png)
 import matplotlib
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
