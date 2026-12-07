@@ -1,6 +1,21 @@
 data/trends/
 data/*.xlsx
+data/**/*.csv
+*.db
+*.sqlite
 *.pbix
+*.mp4
+*.webm
+
+# Python and tool caches
+__pycache__/
+.pytest_cache/
+.venv/
+
+# Tool and editor folders
+graphify-out/
+.codex/
+.vscode/
 
 # Local files
 thumbnails/
