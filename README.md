@@ -8,7 +8,7 @@ This is a five-page Power BI scorecard. It compares emergency department (ED) wa
 
 In July 2026, 15.4% of admitted patients at Credit Valley and 27.4% at Mississauga left the ED within the 8-hour target. The Ontario figure was 28.2%, and the provincial goal is 90%.
 
-Credit Valley ranks in the bottom fifth of Ontario EDs on every measure. For admitted patients' time in the ED, it ranks #147 of 154, at 26.0 h against 17.7 h for Ontario.
+Credit Valley ranks in the bottom fifth of Ontario EDs on three of four measures. The exception is time in the ED for low-urgency patients who are sent home (#127 of 164). For admitted patients' time in the ED, it ranks #147 of 154, at 26.0 h against 17.7 h for Ontario.
 
 Two nearby EDs rank even lower: Osler Etobicoke (27.2 h, #148) and Brampton Civic (30.1 h, #150). Humber River (13.3 h) and Halton Milton (16.2 h) are below the Ontario average. This pattern fits inpatient bed pressure across Peel and neighbouring regions.
 
