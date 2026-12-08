@@ -22,7 +22,7 @@ With 13 months per site, the volume and wait-time correlations and the regressio
 
 ## Dashboard
 
-The Power BI file is `dashboard/ER_Wait_Time_Scorecard.pbix`. A static PDF of all five pages is `dashboard/ER_Wait_Time_Scorecard.pdf`.
+A static PDF of all five pages is `dashboard/ER_Wait_Time_Scorecard.pdf`. The Power BI file is not in this repository, because its model stores the Ontario Health data (see [Data](#data)).
 
 The five pages are the Scorecard (KPI cards and a site table), Trends (13-month trends against Ontario and the 90% goal), Province ranking (every Ontario ED from shortest to longest wait), Volume and patient mix, and Methods and caveats. Page images and build notes are in `docs/methodology.md`.
 
@@ -43,11 +43,11 @@ The five pages are the Scorecard (KPI cards and a site table), Trends (13-month 
 3. Download the 30 monthly trend exports and the July 2026 hospital ranking workbook. Save them in `data/trends/` and as `data/hospital_rankings_2026-07.xlsx`. The steps are in `data/README.md`.
 4. Run `python er_analysis.py`. It prints the scorecard, the patient mix, the correlations and the regression. It also writes `docs/images/regression-gap.png`.
 5. Check the code and the tests: `pip install pytest==9.2.0 ruff==0.17.6`, then `ruff check .` and `pytest`. The tests need no data and no network.
-6. Open `dashboard/ER_Wait_Time_Scorecard.pbix` in Power BI Desktop to explore the report. The Power Query and DAX steps are in `docs/methodology.md`.
+6. To rebuild the report in Power BI Desktop, follow the Power Query and DAX steps in `docs/methodology.md` and apply the theme `dashboard/Clean_Report_Theme.json`.
 
 ## Repository contents
 
-- `dashboard/`: the Power BI file, the PDF export and the report theme (`Clean_Report_Theme.json`).
+- `dashboard/`: the PDF export and the report theme (`Clean_Report_Theme.json`).
 - `er_analysis.py`: the analysis script. It rebuilds the data model, reproduces the report numbers and runs the regression.
 - `scripts/er_rules.py`: the parsing and ranking functions that `er_analysis.py` uses.
 - `tests/`: pytest unit tests for those functions.
@@ -64,7 +64,7 @@ The data is aggregated. It is public reporting from Ontario Health, and no patie
 
 The data is from Ontario Health, [Time Spent in Emergency Departments](https://ontariohealth.ca/system/reporting/performance/time-spent-in-emergency-departments), based on the National Ambulatory Care Reporting System (NACRS) from the Canadian Institute for Health Information (CIHI). It was exported in September 2026.
 
-The raw exports are not stored in this repository, because Ontario Health's [Terms & Conditions](https://ontariohealth.ca/terms-conditions.html) require written permission to reproduce content from its website except for personal use. The `.pbix` file in `dashboard/` also stores the same data in its model.
+The raw exports are not stored in this repository, because Ontario Health's [Terms & Conditions](https://ontariohealth.ca/terms-conditions.html) require written permission to reproduce content from its website except for personal use. For the same reason, the Power BI file is not stored here: its model holds the same data.
 
 The code is licensed under the MIT License (see LICENSE). Each data source keeps its own licence and terms.
 
